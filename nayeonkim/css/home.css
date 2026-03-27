@@ -1,0 +1,67 @@
+/* css조건 5번 만족 */
+@font-face {
+    font-family: 'GMarketSans';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff') format('woff');
+    font-weight: 300;
+    font-display: swap;
+}
+body{
+    font-family: GMarketSans;
+
+    /* css조건 4번 만족 */
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNz7da7EjCchXDwVejMzOyQ_kStezA37eT5A&s);
+    background-size: contain;
+    /* css 3번 조건 만족 */
+    text-align: center;
+    
+}
+
+
+a{
+    text-decoration: none;
+}
+
+
+
+.cm{
+    width: 200px;
+    height: 50px;
+    border: 3px solid #807b7b;
+    border-radius: 50px;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 30px; 
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.cm a{
+    display: block;
+    color: #5A3E2B;;
+}
+
+#intro{
+    background-color:#FFF1DC;
+    margin-bottom: 50px;
+}
+
+#intro:hover{
+    background-color: #FFE2C2;
+}
+
+#tt{
+    background-color:#FFFACD;
+}
+
+#tt:hover{
+    background-color:#fff280;
+}
+h1{
+    font-size: 40px;
+    margin-top: 80px;
+    display: inline-block;
+    background-color: white;
+}

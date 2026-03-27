@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>소개페이지</title>
+    <!--css조건 1번 만족-->
+    <link rel="stylesheet" href="css/introduce.css">
+</head>
+<body>
+    <div class="container">
+    <header>
+    <h2 style="margin: 40px; color:darkgreen;">~ 안녕하세요 ~</h2>
+    <h5>저는</h5><h1 style="color: darkblue;">김나연<br></h1>
+
+    <!-- html 7번 조건 만족 -->
+    <img src="img/anpan1.png" alt="호빵맨사진">
+    <h5>입니다</h5>
+</header>
+<hr><br>
+<main>
+    
+        <section>
+            <h3><span>학과</span></h3>
+            <p>소프트웨어융합학과</p>
+            <h3><span>생일</span></h3>
+            <p>2005.12.07</p>
+            <h3><span>사는 곳</span></h3>
+            <p>서울 마포구 상암동</p>
+        </section>
+
+        <section>
+            <!-- html조건 5번 만족 -->
+            <h3><span>좋아하는 음식</span></h3>
+            <ul>
+                <li>타코</li>
+                <li>햄버거</li>
+                <li>연어</li>
+                <li>훠궈</li>
+                <li>이 세상의 모든 빵</li>
+                <li>샌드위치</li>
+                <li></li>
+            </ul>
+        </section>
+        <section>
+            <h3><span>좋아하는 것</span></h3>
+            <ul>
+                <li>맛집/카페 투어</li>
+                <li>밥먹고 디저트 먹기</li>
+                <li>자전거 타기</li>
+                <li>필름카메라로 사진찍기</li>
+                <li>노을 지는 하늘</li>
+                <li>바다</li>
+            </ul>
+        </section>
+        <section>
+            <h3><span style="background-color:rgb(179, 209, 254);">밸런스 게임</span></h3>
+            <img src="./img/bal1.png">
+            <ol type="A">
+                <li><cite>김치 초코 아이스크림</cite></li>
+                <p>vs</p>
+                <li><cite>마늘 바나나 주스</cite></li>
+            </ol>
+    
+            <p class="ps"> 
+                ☞ 당신의 선택은?<br>
+            </p>
+
+            <!-- html 8번조건 만족 -->
+            <form class="fs">
+                <label> <input type="radio" name="select" value="a">A</label>
+                <label><input type="radio" name="select" value="b">B</label>
+
+            </form>
+        </section>
+        <hr>
+        <article>
+            <p class="pp"><em>★ 자기소개 타임 ★</em></p>
+            <!-- html 8번조건 만족 -->
+            <form>
+                <p>
+                    <label for="name">이름</label><br>
+                    <input type="text" id="name" name="name" placeholder="이름을 입력하세요"/>
+                </p>
+                <p>
+                    <label for="birth">생일</label><br>
+                    <input type="date" name="birth">
+                </p> 
+                <p>
+                    <label for="intro">소개글</label><br>
+                    <textarea 
+                    name="intro"
+                    rows="5"
+                    cols="30"
+                    placeholder="자기소개를 입력하세요"
+                    ></textarea>
+                </p>
+                <p>
+                    <input type="submit" value="제출">
+                   <input type="reset" value="초기화">
+               </p>
+            </form>
+        </article>
+  
+</main>
+</div>
+<footer>
+<h2>감사합니다</h2>
+</footer>
+    
+</body>
+</html>
