@@ -1,0 +1,49 @@
+@font-face { /* css조건 5번 만족 */
+    font-family: 'MaruBuri';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-ExtraLight.woff2);
+    font-weight: 200;
+    font-display: swap;
+}
+
+body {
+    font-family: 'MaruBuri';
+    margin: 0;
+    background-color: #f5f7fb;
+    color: #292929;
+    text-align: center; /* css조건 3번 만족 */
+}
+
+header {
+    background-color: #4a90e2;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.welcome, .image-box, .hobby {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.hobby ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 20px;
+}
