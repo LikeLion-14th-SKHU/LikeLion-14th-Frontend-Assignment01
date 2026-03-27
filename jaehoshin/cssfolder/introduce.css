@@ -1,0 +1,76 @@
+#title{
+    position: fixed;
+    top:0px;
+    width: 100%;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+    font-size:40px;
+    font-family: "Black Han Sans", sans-serif;
+    background-color: white;
+    /* css 조건 5번 만족 */
+    
+}
+
+
+body{
+    margin-left: 40px;
+  font-family: "Yeon Sung", system-ui;
+    /* css 조건 5번 만족 */
+  font-weight: 400;
+  font-size: 25px;
+  font-style: normal;
+  background-image: url(data:image/jpeg;base64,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);
+/* css 조건 4번 만족 */
+}
+
+
+h1{
+    margin-top: 100px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+table{
+    margin-top: 25px;
+    margin-right: 40px;
+    display: inline-flex;
+    background-color: rgb(255, 244, 231);
+}
+
+td{
+    width: 100px;
+    height: 40px;
+    text-align: center;
+}
+/* css 조건 3번 만족 */
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+nav{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+#b1, #b2 {
+border: 2px solid gray;
+padding: 30px;
+margin: 30px;
+border-radius: 20px;
+font-size: 30px;
+font-family: 'Roboto', sans-serif;
+background-color: antiquewhite;
+}
+
+#b3{
+    padding: 30px;
+margin: 30px;
+border-radius: 20px;
+font-size: 40px;
+font-family: "Black Han Sans", sans-serif;
+}

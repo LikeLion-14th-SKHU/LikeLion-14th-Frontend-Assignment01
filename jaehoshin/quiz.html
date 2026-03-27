@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quiz</title>
+    <!-- html 조건 1번 만족 -->
+    <!-- html 조건 2번 만족 -->
+
+    <link rel="stylesheet" href="./cssfolder/quiz.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Yeon+Sung&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<!-- css 조건 5번 만족 -->
+<!-- html 조건 3번 만족 -->
+<body>
+    <header>
+        <div id = "title"><a href="./home.html" target="_self">HELLO LION!</a></div>
+<!-- html 조건 4번 만족 -->
+        <h1>정보 입력</h1>
+    </header>
+    <main>
+        <!-- html 조건 8번 만족 -->
+        <form>
+            <p>
+                <label for="name">이름</label><br>
+                <input type="text"
+                id="name"
+                name="name"
+                placeholder="이름을 입력하세요">
+            </p>
+            <p>
+                <label for="age">나이</label><br>
+                <input type="number"
+                name="age"
+                min="1"
+                max="120"
+                step="1"
+                placeholder="나이를 입력하세요">
+            </p>
+            <p>
+                <label for="birth">생일</label><br>
+                <input type="date" name birth>    
+            </p>
+            <hr>
+            <h2>퀴즈 시작!</h2>
+            <ol>
+                <li>재호가 좋아하는 음식은?</li>
+                <label>
+                   <br> 
+                    <input type="radio" name="food" value="김치찌개">
+                    김치찌개
+                </label>
+                <label>
+                    <input type="radio" name="food" value="햄버거">
+                    햄버거
+                </label>
+                <label>
+                    <input type="radio" name="food" value="생선까스">
+                    생선까스
+                </label>
+                <br>
+                <br>
+                <br>
+                <li>재호가 수강하는 과목은?</li>
+                <br>
+                <label>
+                    <input type="radio" name="subject" value="채플">
+                    채플
+                </label>
+                <label>
+                    <input type="radio" name="subject" value="공업수학">
+                    공업수학
+                </label>
+                <label>
+                    <input type="radio" name="subject" value="운영체제">
+                    운영체제
+                </label>
+                 <br>
+                 <br>
+                 <br>
+                 <li>재호의 학과에 속하지 않는것을 고르시오.</li>
+                 <br>
+                <label>
+                    <input type="radio" name="department" value="신문방송학">
+                    신문방송학
+                </label>
+                <label>
+                    <input type="radio" name="department" value="소프트웨어공학">
+                    소프트웨어공학
+                </label>
+                <label>
+                    <input type="radio" name="department" value="경제학">
+                    경제학
+                </label>
+            </ol>
+            <hr>
+            <label for="review">소감</label><br>
+            <textarea
+                name="review"
+                rows="7"
+                cols="70"
+                placeholder="발표를 들은 소감을 작성하시오."
+            ></textarea>
+            <p>
+                <input type="submit" value="제출">
+                <input type="reset" value="초기화">
+            </p>
+        </form>
+                    <br>
+            <nav>
+                <div id="b1">
+                    <a href="introduce.html" target="_self">소개</a>
+                    </div>
+                    <div id="b3">click!</div>
+                    <div id="b2">
+                    <a href="quiz.html" target="_self">퀴즈</a>
+                </div>    
+            </nav>
+<!-- html 4번 조건 만족 -->
+<br>
+    </main>
+</body>
+</html>
